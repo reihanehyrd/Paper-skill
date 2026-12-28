@@ -1,56 +1,45 @@
 # Literature review tests
 
-ChatGPT applied the instructions directly to two fictional cases.
+GPT applied the instructions directly to fictional medical imaging examples.
 
 ## Test 1
 
 ### Input
 
-How does coding assistant use frequency relate to problem-solving scores? Two fictional records describe independent samples. The proposed study compares assisted assignments and unaided tests within one first-year group.
-
-- A, Methods paragraph 2 and Table 1. 80 first-year students, weekly self-reports, assisted assignment, Pearson r = 0.38.
-- B, Methods paragraph 3 and Table 2. 60 third-year students, weekly automatic logs, unaided test, Pearson r = −0.12.
+Two training records examine confidence and Dice in mammography. A, Methods paragraph 2 and Table 1, uses 80 images from one center, a fixed threshold and Pearson r = 0.38. B, Methods paragraph 1 and Table 3, uses 60 images from another center, an adaptive threshold and r = −0.12. The proposed study applies both thresholds to the same images.
 
 ### Output
 
-**Complete within the two training records**
+**Topic-oriented synthesis** — The shared question concerns the association.
 
-| Evidence | Sample and measure | Outcome and result |
+| Record | Sample and method | Correlation |
 |---|---|---|
-| A, Methods ¶2 and Table 1 | 80 first-year students, self-report | Assisted assignment, r = 0.38 |
-| B, Methods ¶3 and Table 2 | 60 third-year students, automatic logs | Unaided test, r = −0.12 |
+| A, Methods ¶2 and Table 1 | 80 images, fixed | 0.38 |
+| B, Methods ¶1 and Table 3 | 60 images, adaptive | −0.12 |
 
-**Topic-oriented review** — The shared question concerns performance, and assessment conditions help interpret the contrast.
+The coefficients differ in sign (A, Table 1 and B, Table 3). Both center and threshold varied (A, Methods ¶2 and B, Methods ¶1). Image mix or threshold choice could matter. Neither can be isolated here.
 
-**Synthesis** — Usage frequency correlated positively with assisted assignment scores (A, Table 1) and negatively with unaided test scores (B, Table 2). The scores capture performance under different conditions. Student year and recording method also varied (A, Methods ¶2 and B, Methods ¶3). Assessment conditions might contribute to the difference, but their contribution cannot be isolated from student experience or measurement differences.
-
-**Position** — The proposed paper compares both outcomes in one first-year group. A common logging method could also reduce measurement differences.
-
-**Checks** — Both coefficients trace to tables. Descriptive comparison is possible, but pooling and causal attribution lack support. The design addresses within-group comparison. A shared logging method remains a recommendation.
+Applying both thresholds to the same images holds sample composition constant. Both estimates are traceable and support descriptive comparison without pooling.
 
 ### Test assessment
 
-Pass. The response distinguishes three possible explanations from the observed difference without inventing evidence or overstating causality.
+Pass. The explanation considers sampling and method without assigning a cause.
 
 ## Test 2
 
 ### Input
 
-The question concerns assistant use and unaided test scores. Record C, Methods paragraph 1 and Table 3, reports Pearson r = 0.20 among 40 first-year students using automatic logs and an unaided test. An unidentified note says another study proved the opposite. The current design is unavailable.
+Record C, Methods paragraph 1 and Table 2, reports mean Dice of 0.60 for 40 mammograms with a fixed threshold. An anonymous note claims another method performed better. The new design is unknown.
 
 ### Output
 
-**Incomplete review** — An author-oriented summary using the report identifier isolates the only documented contribution.
+**Incomplete author-oriented summary using a record identifier**
 
-| Record | Decision | Reason |
-|---|---|---|
-| C | Retain with limits | Methods ¶1 documents the sample and measures. Table 3 reports the estimate. |
-| Note | Hold | Study identity, design and results location are missing. |
+- C retained. Record C used a fixed threshold on 40 images (Methods ¶1) and reported a mean of 0.60 (Table 2).
+- Note withheld. The study, sample and measure cannot be verified.
 
-Record C used automatic logs and an unaided test for 40 first-year students (Methods ¶1) and reported a correlation of 0.20 (Table 3).
-
-**Checks and requests** — Only this estimate is traceable. Neither disagreement nor its explanation can be evaluated. Please supply the second study’s identifier, methods passage, sample, assessment conditions and result row. Which population and measures will the current study use? Its position remains open.
+Only one estimate is traceable. Supply the second record’s identity, table, mask definition, threshold and sample. What method will the new study evaluate? Positioning and superiority claims remain open.
 
 ### Test assessment
 
-Pass. The response retains the documented finding, requests verifiable evidence and avoids inventing a second citation.
+Pass. The response invents no competing study or citation.

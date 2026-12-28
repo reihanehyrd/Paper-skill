@@ -1,49 +1,43 @@
-# Paper introduction tests
+# Introduction tests
 
-ChatGPT applied the instructions directly to two fictional cases.
+GPT applied the instructions directly to fictional medical imaging examples.
 
 ## Test 1
 
 ### Input
 
-A programming instructor planning practice tasks needs to know whether frequent coding assistant use relates to independent problem solving. The draft says no research has examined usage frequency and independent test scores. The goal is to examine that association among first-year students using a correlational design. No prior studies are supplied.
+Readers need to locate model attention when checking mammography explanations. The draft says no study has examined heatmap overlap with lesions. The aim is to measure overlap. No prior evidence is supplied.
 
 ### Output
 
-**Incomplete introduction**
+**Incomplete introduction** — When reviewing a mammogram, readers can assess a model explanation by checking whether the highlighted region overlaps the lesion marked by an expert.
 
-When designing programming exercises, instructors decide when students may use a coding assistant. An important consideration is how frequent use relates to first-year students’ ability to solve problems independently.
+The practical stakes are clear (M1). Without prior evidence (M2), the field-wide gap (M3) cannot be established. The aim is known but the method and added value remain open (M4). No outline is supplied (M5).
 
-**Review** — The decision establishes the stakes. The first transition stops because there is no evidence for the claimed gap. The objective suits a correlational design, but its link to earlier limitations remains unverified.
-
-**Moves** — M1 is clear. Missing evidence in M2 blocks M3 and M4c. The objective and design support M4a and M4b. No outline was supplied for M5.
-
-**Evidence needed** — Please provide the methods passage and results row from the closest study. Did it sample first-year students, measure frequency or only access, and test students without tools? Where is the limitation documented? To retain the field-wide claim, provide databases, search strings, dates and screening results.
+Please provide the closest study’s lesion delineation method, heatmap type, metric and result table. A field-wide claim also needs databases, search dates and screening results. Which method will this study use?
 
 ### Test assessment
 
-Pass. The response distinguishes practical importance from evidence of a gap and requests specific supporting material.
+Pass. Practical relevance was distinguished from evidence for the gap.
 
 ## Test 2
 
 ### Input
 
-The instructor wants to understand independent performance after assisted practice. Report A, Methods and Table 1, found a positive association between use frequency and grades on assignments allowing assistance among 80 first-year students. The current correlational study examines weekly use and unaided test scores in the same year group.
+Distinguish model confidence from heatmap overlap in mammography. Report A gives only mean Dice across 80 mammograms in Table 1. Its methods omit confidence. The proposed study uses Pearson correlation between confidence and Dice at one center.
 
 ### Output
 
-**Final introduction within the scope of Report A**
+**Final within the supplied evidence**
 
-When planning programming exercises, instructors need to distinguish performance with a coding assistant from the ability to solve problems independently.
+Interpreting mammography heatmaps requires distinguishing model confidence from spatial overlap with a lesion.
 
-Among 80 first-year students, more frequent use was associated with higher assignment grades (Report A, Table 1). The assignment allowed assistance (Report A, Methods). Those grades therefore leave open how students perform unaided.
+Report A summarized Dice scores for 80 images (Table 1). Its methods did not include confidence. The reported average therefore leaves open whether overlap varies with confidence.
 
-The present study aims to examine independent performance. Its correlational design pairs weekly use frequency with unaided test scores for first-year students. This distinction may help instructors interpret assisted assignment grades alongside independent performance. Among first-year programming students, how is weekly coding assistant use associated with scores on an unaided problem-solving test?
+The present study examines this relationship using Pearson correlation. This approach may help readers interpret the two measures separately. How is model confidence associated with Dice score in mammograms from this center?
 
-**Moves** — Paragraph 1 establishes the stakes (M1). Paragraph 2 connects Report A to its limitation (M2 and M3). Paragraph 3 gives the aim, design and potential value (M4a–M4c). M5 is omitted because no unusual structure was reported.
-
-**Review** — The practical decision motivates the distinction in assessment conditions. That distinction links the opening to Report A. Its documented limitation leads directly to the unaided outcome. The question matches the correlational objective. No open issues within the stated scope.
+**Review** — The practical distinction (M1) motivates reviewing Report A (M2). Its missing variable (M3) leads to the aim, design and potential value (M4a–M4c). No unusual structure warrants M5.
 
 ### Test assessment
 
-Pass. The gap stays within the supplied evidence and explains why the proposed outcome matters.
+Pass. The question follows from a specific limitation without claiming a universal gap.

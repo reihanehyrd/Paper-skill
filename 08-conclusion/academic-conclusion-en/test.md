@@ -1,43 +1,37 @@
-# Paper conclusion tests
+# Conclusion tests
 
-ChatGPT applied the instructions directly to two fictional cases.
+GPT applied the instructions directly to fictional medical imaging examples.
 
 ## Test 1
 
 ### Input
 
-How does generative AI use relate to GPA? The study examined 200 volunteer computer engineering students in one course at one university. Table 2 reports Pearson r = 0.42. The draft says “This study proved that AI raises GPA for all students nationwide.”
+Does confidence correlate with Dice? Table 2 gives Pearson r = 0.42 on 200 mammograms from one center. The draft claims “High confidence guarantees correct diagnosis in all hospitals.”
 
 ### Output
 
-**Revised.** “Proved” and “raises” exceed a correlational design. “All students nationwide” exceeds the coverage of this course.
+**Revision required.** A correlation cannot support a guarantee. Dice measures overlap, and only one center contributed images.
 
-**Conclusion** — This study examined the relationship between generative AI use and GPA. Among the 200 volunteers in this course, greater use was associated with higher GPA (Pearson r = 0.42, Table 2). The association alone cannot establish that AI use increased GPA.
+The study examined confidence and Dice. Higher confidence was associated with greater overlap in the 200 images from this center (Table 2, r = 0.42). The finding may guide joint review of both measures in this dataset. Independent centers should repeat the analysis to assess generalizability.
 
-Voluntary participation and recruitment from a single course limit generalization. The finding can guide further investigation of usage patterns within this course. Sampling across disciplines and universities would help assess whether the association persists elsewhere.
-
-**Check** — Direction and magnitude match the table. The conclusion identifies the sample and distinguishes future work from the observed result.
+**Check** — The conclusion stays within the observed sample and outcome. No unresolved issue affects this statement.
 
 ### Test assessment
 
-Pass. The revision removes causal and population overclaims and explains why the evidence supports a narrower statement.
+Pass. The revision corrects generalization and outcome substitution.
 
 ## Test 2
 
 ### Input
 
-Is assistant use associated with exercise grades? Does that association persist on an independent test? Table 1 reports a positive coefficient of 0.30 for exercises among 40 students in one class. No independent test result was supplied. The draft says “The association persisted on the independent test.”
+Does the heatmap overlap the lesion and is the written explanation valid? Table 1 reports mean Dice of 0.60 in 40 images. Text evaluation is unavailable. The draft endorses both.
 
 ### Output
 
-**Incomplete.** The claim of persistence lacks evidence.
+**Incomplete** — Mean Dice was 0.60 across 40 images (Table 1). This describes spatial alignment only. Remove the endorsement of textual validity.
 
-**Supported conclusion** — Among the 40 students, assistant use was positively associated with exercise grades (coefficient 0.30, Table 1). The finding describes exercise performance only. It cannot establish how students performed independently.
-
-**Next step** — Assess the association separately for the unaided test. Was this analysis conducted? Please provide the sample size, measure and corresponding result row.
-
-**Check** — The first question is answered. The second remains open.
+Compare each written claim against image evidence. Are those results available with the number of claims assessed? The second question remains open.
 
 ### Test assessment
 
-Pass. The response preserves the supported finding without treating missing evidence as confirmation or rejection.
+Pass. The supported finding was retained without inferring text quality from Dice.
