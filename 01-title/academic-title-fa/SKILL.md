@@ -1,6 +1,6 @@
 ---
 name: academic-title-fa
-description: Generate or review Persian research article titles from a question, scope, method and evidence. Use for title drafting, revision or checking unsupported claims. Ask for missing information before finalizing.
+description: Generate or review Persian research paper titles from a question, scope, method and evidence. Use for title drafting, revision or checking unsupported claims. Ask for missing information before finalizing.
 ---
 
 <div dir="rtl" align="right">

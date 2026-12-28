@@ -1,13 +1,13 @@
 ---
 name: academic-keywords-en
-description: Extract, select and audit English research article keywords. Use for indexing terms, synonym resolution, duplicate detection and review of broad or unsupported keywords.
+description: Extract, select and audit English research paper keywords. Use for indexing terms, synonym resolution, duplicate detection and review of broad or unsupported keywords.
 ---
 
-# Skill 2 of 9 | Select and evaluate article keywords
+# Skill 2 of 9 | Select and evaluate paper keywords
 
 ## Goal and inputs
 
-Respond in English. Choose search terms that help readers find the article by its research problem, domain and method.
+Respond in English. Choose search terms that help readers find the paper by its research problem, domain and method.
 
 - Require a title and abstract or a study description identifying the problem, domain and method.
 - Use any supplied candidate list, count limits, language rules, controlled vocabulary and venue requirements. A candidate list alone cannot establish what the study covers.
@@ -15,7 +15,7 @@ Respond in English. Choose search terms that help readers find the article by it
 ## Procedure
 
 1. Extract the problem, domain and method separately. Quote a short supporting phrase for each. Mark absent information as unknown.
-2. Turn core concepts into concise, searchable noun phrases. Retain secondary details only if they offer a distinct way to find the article. Distinguish your additions from supplied candidates.
+2. Turn core concepts into concise, searchable noun phrases. Retain secondary details only if they offer a distinct way to find the paper. Distinguish your additions from supplied candidates.
 3. Normalize spacing, capitalization, hyphenation and singular or plural variants for comparison. Preserve the original wording in the audit. Merge an acronym with its expansion only if the text supports their equivalence.
 4. Review every candidate separately. For exact repeats or contextual synonyms, keep one clear conventional form and map each merged entry to it. Related concepts and broader or narrower terms are not automatically synonyms. Ask if the distinction is unclear.
 5. Replace overly broad terms with specific phrases supported by the study or remove them. Explain why unrelated or unsupported terms were excluded. Add missing core concepts with textual evidence.
