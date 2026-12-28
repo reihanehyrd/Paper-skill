@@ -14,7 +14,7 @@ description: Draft or review a paper introduction. Check the research gap, parag
 <p dir="rtl" align="right">۴. جمله آخر هر بند و جمله اول بند بعد را کنار هم بخوان. اگر پیوند اهمیت با شواهد یا پیوند شکاف با هدف روشن نیست، جمله گذار بنویس. هر متغیر تازه را معرفی یا حذف کن.</p>
 <h2 dir="rtl" align="right">نقشه پنج گام مقدمه</h2>
 <p dir="rtl" align="right">این گام‌ها نقش جمله‌ها را نشان می‌دهند. لازم نیست پنج بند جدا بنویسی.</p>
-<table dir="rtl" align="right">
+<table dir="rtl">
 <thead>
 <tr>
 <th dir="rtl" align="right">گام</th>
