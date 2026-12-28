@@ -1,43 +1,37 @@
-# Paper results tests
+# Results tests
 
-ChatGPT applied the instructions directly to two fictional cases.
+GPT applied the instructions directly to fictional medical imaging examples.
 
 ## Test 1
 
 ### Input
 
-How does AI tool use relate to GPA? For the same 200 students, draft paragraph 2 says “The coefficient was 0.48, so the tool raised GPA.” Table 2, GPA row, and Figure 1 label both show 0.42. Original output version 3, Pearson row for use and GPA, gives n = 200 and r = 0.421. Report two decimals.
+For 200 mammograms, paragraph 2 says “The coefficient was 0.48, so the model became more accurate.” Table 2 and Figure 1 show 0.42 for confidence versus Dice. Original output version 3, Pearson row, shows 0.421. Use two decimals.
 
 ### Output
 
-**Ready after correcting paragraph 2**
+**Ready after correction** — Confidence was positively associated with Dice across 200 images (Pearson r = 0.42, Table 2 and Figure 1).
 
-**Finding** — Among 200 students, AI tool use was positively associated with GPA (Pearson r = 0.42, Table 2 and Figure 1).
+**Reconciliation** — Version 3 gives 0.421, which rounds to 0.42. Replace 0.48 in paragraph 2. The table and figure agree.
 
-**Reconciliation** — The original Pearson row in version 3 gives 0.421 for this group, which rounds to 0.42. Table 2 and Figure 1 match. Replace 0.48 in paragraph 2 with 0.42. Rounding cannot explain the discrepancy.
-
-**Discussion note** — Remove the claim that the tool raised GPA. Correlation alone cannot establish that effect. No unresolved issue remains for the descriptive finding.
+**Discussion note** — Remove the claim of increased diagnostic accuracy. That outcome was not assessed. The numerical discrepancy is resolved.
 
 ### Test assessment
 
-Pass. The response locates the error, uses the original estimate to correct it and keeps causal interpretation out of the finding.
+Pass. The correction follows the original analysis and separates interpretation from reporting.
 
 ## Test 2
 
 ### Input
 
-How many students completed the exercise? Paragraph 1 reports 60 of 100. Table 1, completion row, reports 65 of 100. Figure 2 is labeled 65%. The original completion log and extraction dates are unavailable.
+How many heatmaps overlapped the lesion? Paragraph 1 gives 60 of 100, Table 1 gives 65 of 100 and Figure 2 shows 65%. Original data are unavailable.
 
 ### Output
 
-**Pending** — The final completion count cannot be verified.
+**Pending** — The count is unverified. Paragraph 1 and Table 1 differ by five images or five percentage points. Figure 2 agrees with the table percentage.
 
-**Reconciliation** — Paragraph 1 implies 60% and Table 1 implies 65%. Figure 2 matches the table percentage. The discrepancy is five students or five percentage points. Neither value is selected as final.
-
-**Request** — Supply the original count of unique completers, completion definition, cohort filter, extraction date and Figure 2 denominator. Recheck all three displays against the same version.
-
-**Discussion note** — The reason for the discrepancy is unknown. No inference about student performance is warranted.
+Please supply the original counts, overlap threshold, selection filter and figure denominator. The reason for disagreement and implications for performance remain open.
 
 ### Test assessment
 
-Pass. The response quantifies the discrepancy without treating agreement between a table and figure as a substitute for primary data.
+Pass. Two agreeing displays cannot replace the original data.

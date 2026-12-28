@@ -1,44 +1,33 @@
-# Paper appendices tests
+# Appendices tests
 
-ChatGPT applied the instructions directly to two fictional cases.
+GPT applied the instructions directly to fictional medical imaging examples.
 
 ## Test 1
 
 ### Input
 
-Section 3.2 states “Usage frequency was recorded by questionnaire (Appendix 1, Coding Assistant Use Questionnaire).” The complete submission inventory contains only the paper.
+Section 3.2 says “Mammography explanation quality was assessed with the questionnaire in Appendix 1.” Its listed title is “Model Explanation Assessment Questionnaire.” The complete submission contains only the paper.
 
 ### Output
 
-**Incomplete**
+**Incomplete** — Section 3.2 points to Appendix 1, Model Explanation Assessment Questionnaire. The file is missing and its version is unknown. The instrument cannot be checked.
 
-- Location — Section 3.2
-- Number and title — Appendix 1, Coding Assistant Use Questionnaire
-- File and version — Missing file, unknown version
-- Decision — The reference has no target. Readers cannot check the measurement instrument.
-
-Please supply the blank questionnaire as administered, its version details and redistribution status. Participant responses are unnecessary. Verify the number, title and access against Section 3.2 upon receipt. If redistribution is restricted, document the restriction and any approved request process.
-
-**Check** — One unresolved reference remains. The instrument itself cannot be inspected.
+Supply the blank instrument as administered, its version and redistribution permission. No participant responses or identifiable images are needed. Retain the reference for follow-up and verify number, title and access upon receipt.
 
 ### Test assessment
 
-Pass. The response locates the missing item by number, title and section without constructing questions or a substitute file.
+Pass. The missing document was located without inventing items.
 
 ## Test 2
 
 ### Input
 
-The complete paper reports a short comparison. Table 1 in the body contains variable definitions, the formula and every input and output. The only proposed appendix duplicates Table 1 exactly. There are no appendix references or additional venue requirements.
+Table 1 contains all fictional values and the formula for computing Dice on mammography heatmaps. The complete inventory proposes only a duplicate of this table. No other references or venue requirements apply.
 
 ### Output
 
-**No appendix needed**
-
-Table 1 contains everything required to check the calculation. Omit the duplicate from the proposed inventory. It adds no reproducibility detail and could diverge from the original in later revisions.
-
-**Check** — No unresolved reference or necessary supplementary item remains. No new number or title is required.
+**No appendix needed** — Table 1 suffices to reconstruct the calculation. Omit the proposed duplicate to avoid version drift. No references remain unresolved and no new identifier or title is needed.
 
 ### Test assessment
 
-Pass. The decision explains redundancy and distinguishes an unnecessary appendix from a missing one.
+Pass. The decision explains why the complete paper needs no supplement.

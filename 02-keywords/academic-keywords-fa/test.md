@@ -1,229 +1,109 @@
 <div dir="rtl" align="right">
-<h1 dir="rtl" align="right">گزارش آزمون | کلیدواژه‌های مقاله</h1>
-<p dir="rtl" align="right">این دو آزمون با داده‌های فرضی و اجرای مستقیم دستورالعمل در چت جی‌پی‌تی انجام شدند.</p>
+<h1 dir="rtl" align="right">گزارش آزمون | کلیدواژه‌ها</h1>
+<p dir="rtl" align="right">اجرای مستقیم در GPT با داده‌های فرضی تصویربرداری پزشکی.</p>
 <h2 dir="rtl" align="right">آزمون ۱</h2>
 <h3 dir="rtl" align="right">ورودی</h3>
-<p dir="rtl" align="right"><strong>عنوان</strong> — رابطه میزان استفاده از ابزارهای هوش مصنوعی با عملکرد تحصیلی دانشجویان کارشناسی مهندسی کامپیوتر دانشگاه تهران</p>
-<p dir="rtl" align="right"><strong>چکیده</strong> — این پژوهش رابطه میزان استفاده از ابزارهای هوش مصنوعی مولد و عملکرد تحصیلی دانشجویان مهندسی کامپیوتر را بررسی می‌کند. در مطالعه توصیفی همبستگی، داده‌های ۲۰۰ دانشجوی کارشناسی دانشگاه تهران با پرسش‌نامه گردآوری شد. عملکرد تحصیلی (پیشرفت تحصیلی) با میانگین نمرات سنجیده شد. ضریب همبستگی پیرسون ۰٫۴۲ بود.</p>
-<p dir="rtl" align="right"><strong>فهرست اولیه</strong> — هوش مصنوعی مولد، عملکرد تحصیلی، پیشرفت تحصیلی، فناوری، دانشجویان مهندسی کامپیوتر، بلاک‌چین، آموزش، هوش مصنوعی مولد</p>
-<p dir="rtl" align="right">فهرست را بازبینی کن. نشریه ۴ تا ۶ کلیدواژه می‌پذیرد.</p>
+<p dir="rtl" align="right">عنوان و خلاصه پژوهش درباره ارتباط اطمینان مدل با همپوشانی نقشه حرارتی و ضایعه در ماموگرافی است. مطالعه از هوش مصنوعی توضیح‌پذیر (هوش مصنوعی تبیین‌پذیر)، ضریب دایس و همبستگی پیرسون استفاده کرده است. فهرست را به ۶ مدخل برسان. ماموگرافی، هوش مصنوعی توضیح‌پذیر، هوش مصنوعی تبیین‌پذیر، فناوری، بلاک‌چین، ماموگرافی، نقشه حرارتی.</p>
 <h3 dir="rtl" align="right">خروجی</h3>
-<p dir="rtl" align="right"><strong>وضعیت نهایی</strong></p>
+<p dir="rtl" align="right"><strong>نهایی</strong> — مسئله، رابطه اطمینان با همپوشانی است. ماموگرافی حوزه و دایس و پیرسون به ترتیب سنجه و روش تحلیل هستند.</p>
 <table dir="rtl">
 <thead>
 <tr>
-<th dir="rtl" align="right">محور</th>
-<th dir="rtl" align="right">مفهوم</th>
-<th dir="rtl" align="right">شاهد</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td dir="rtl" align="right">مسئله</td>
-<td dir="rtl" align="right">ارتباط استفاده از ابزارها با عملکرد</td>
-<td dir="rtl" align="right">«رابطه میزان استفاده از ابزارهای هوش مصنوعی مولد و عملکرد تحصیلی»</td>
-</tr>
-<tr>
-<td dir="rtl" align="right">حوزه</td>
-<td dir="rtl" align="right">آموزش دانشگاهی مهندسی کامپیوتر</td>
-<td dir="rtl" align="right">«دانشجویان کارشناسی مهندسی کامپیوتر»</td>
-</tr>
-<tr>
-<td dir="rtl" align="right">روش</td>
-<td dir="rtl" align="right">مطالعه همبستگی</td>
-<td dir="rtl" align="right">«ضریب همبستگی پیرسون»</td>
-</tr>
-</tbody>
-</table>
-<table dir="rtl">
-<thead>
-<tr>
-<th dir="rtl" align="right">عبارت</th>
-<th dir="rtl" align="right">تصمیم</th>
-<th dir="rtl" align="right">صورت منتخب</th>
+<th dir="rtl" align="right">ورودی یا پیشنهاد</th>
+<th dir="rtl" align="right">تصمیم و صورت منتخب</th>
 <th dir="rtl" align="right">دلیل</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td dir="rtl" align="right">هوش مصنوعی مولد، بار اول</td>
-<td dir="rtl" align="right">حفظ</td>
-<td dir="rtl" align="right">هوش مصنوعی مولد</td>
-<td dir="rtl" align="right">چکیده نوع ابزار را مشخص کرده است.</td>
+<td dir="rtl" align="right">ماموگرافی اول</td>
+<td dir="rtl" align="right">حفظ ماموگرافی</td>
+<td dir="rtl" align="right">نوع تصویر</td>
 </tr>
 <tr>
-<td dir="rtl" align="right">عملکرد تحصیلی</td>
-<td dir="rtl" align="right">حفظ</td>
-<td dir="rtl" align="right">عملکرد تحصیلی</td>
-<td dir="rtl" align="right">متغیر عنوان است و با میانگین نمرات سنجیده شده است.</td>
+<td dir="rtl" align="right">هوش مصنوعی توضیح‌پذیر</td>
+<td dir="rtl" align="right">حفظ همان عبارت</td>
+<td dir="rtl" align="right">حوزه پژوهش</td>
 </tr>
 <tr>
-<td dir="rtl" align="right">پیشرفت تحصیلی</td>
-<td dir="rtl" align="right">ادغام</td>
-<td dir="rtl" align="right">عملکرد تحصیلی</td>
-<td dir="rtl" align="right">چکیده هر دو را در این مطالعه با یک شاخص تعریف کرده است.</td>
+<td dir="rtl" align="right">هوش مصنوعی تبیین‌پذیر</td>
+<td dir="rtl" align="right">ادغام در هوش مصنوعی توضیح‌پذیر</td>
+<td dir="rtl" align="right">هم‌معنی در خلاصه</td>
 </tr>
 <tr>
 <td dir="rtl" align="right">فناوری</td>
 <td dir="rtl" align="right">حذف</td>
-<td dir="rtl" align="right">—</td>
-<td dir="rtl" align="right">از نوع ابزار مورد بررسی گسترده‌تر است.</td>
-</tr>
-<tr>
-<td dir="rtl" align="right">دانشجویان مهندسی کامپیوتر</td>
-<td dir="rtl" align="right">حفظ</td>
-<td dir="rtl" align="right">دانشجویان مهندسی کامپیوتر</td>
-<td dir="rtl" align="right">گروه مورد مطالعه را مشخص می‌کند.</td>
+<td dir="rtl" align="right">بسیار کلی</td>
 </tr>
 <tr>
 <td dir="rtl" align="right">بلاک‌چین</td>
 <td dir="rtl" align="right">حذف</td>
-<td dir="rtl" align="right">—</td>
-<td dir="rtl" align="right">در مسئله، ابزار یا روش پژوهش نقشی ندارد.</td>
+<td dir="rtl" align="right">بدون شاهد</td>
 </tr>
 <tr>
-<td dir="rtl" align="right">آموزش</td>
-<td dir="rtl" align="right">حذف</td>
-<td dir="rtl" align="right">—</td>
-<td dir="rtl" align="right">رشته و گروه دانشجویان حوزه را دقیق‌تر نشان می‌دهند.</td>
+<td dir="rtl" align="right">ماموگرافی دوم</td>
+<td dir="rtl" align="right">ادغام در ماموگرافی</td>
+<td dir="rtl" align="right">تکرار</td>
 </tr>
 <tr>
-<td dir="rtl" align="right">هوش مصنوعی مولد، بار دوم</td>
-<td dir="rtl" align="right">ادغام</td>
-<td dir="rtl" align="right">هوش مصنوعی مولد</td>
-<td dir="rtl" align="right">تکرار دقیق مورد اول است.</td>
+<td dir="rtl" align="right">نقشه حرارتی</td>
+<td dir="rtl" align="right">حفظ نقشه حرارتی</td>
+<td dir="rtl" align="right">ابزار توضیح</td>
 </tr>
 <tr>
-<td dir="rtl" align="right">مطالعه همبستگی</td>
+<td dir="rtl" align="right">اطمینان مدل</td>
 <td dir="rtl" align="right">افزودن</td>
-<td dir="rtl" align="right">مطالعه همبستگی</td>
-<td dir="rtl" align="right">طرح پژوهش در چکیده آمده و در فهرست غایب است.</td>
+<td dir="rtl" align="right">متغیر اصلی</td>
 </tr>
 <tr>
-<td dir="rtl" align="right">میانگین نمرات</td>
+<td dir="rtl" align="right">ضریب دایس</td>
 <td dir="rtl" align="right">افزودن</td>
-<td dir="rtl" align="right">میانگین نمرات</td>
-<td dir="rtl" align="right">شاخص عینی سنجش عملکرد را برای جست‌وجو مشخص می‌کند.</td>
+<td dir="rtl" align="right">سنجش همپوشانی</td>
 </tr>
 <tr>
-<td dir="rtl" align="right">ضریب همبستگی پیرسون</td>
+<td dir="rtl" align="right">همبستگی پیرسون</td>
 <td dir="rtl" align="right">افزودن</td>
-<td dir="rtl" align="right">ضریب همبستگی پیرسون</td>
-<td dir="rtl" align="right">روش تحلیل را در کنار نوع طرح نشان می‌دهد.</td>
+<td dir="rtl" align="right">روش تحلیل</td>
 </tr>
 </tbody>
 </table>
-<p dir="rtl" align="right"><strong>۶ کلیدواژه</strong></p>
-<p dir="rtl" align="right">هوش مصنوعی مولد، عملکرد تحصیلی، دانشجویان مهندسی کامپیوتر، مطالعه همبستگی، میانگین نمرات، ضریب همبستگی پیرسون</p>
-<table dir="rtl">
-<thead>
-<tr>
-<th dir="rtl" align="right">معیار</th>
-<th dir="rtl" align="right">ارزیابی</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td dir="rtl" align="right">پوشش</td>
-<td dir="rtl" align="right">قبول. دو مفهوم مسئله، گروه و طرح مطالعه حضور دارند.</td>
-</tr>
-<tr>
-<td dir="rtl" align="right">ارتباط</td>
-<td dir="rtl" align="right">قبول. هر شش عبارت در متن پشتوانه دارند.</td>
-</tr>
-<tr>
-<td dir="rtl" align="right">دقت و جست‌وجوپذیری</td>
-<td dir="rtl" align="right">قبول. نوع ابزار و رشته، جست‌وجو را محدود می‌کنند.</td>
-</tr>
-<tr>
-<td dir="rtl" align="right">نبود تکرار</td>
-<td dir="rtl" align="right">قبول. هر مفهوم یک مدخل دارد.</td>
-</tr>
-<tr>
-<td dir="rtl" align="right">ضوابط</td>
-<td dir="rtl" align="right">قبول. شش مدخل در بازه مجاز است.</td>
-</tr>
-</tbody>
-</table>
+<p dir="rtl" align="right"><strong>۶ مدخل</strong> — ماموگرافی، هوش مصنوعی توضیح‌پذیر، نقشه حرارتی، اطمینان مدل، ضریب دایس، همبستگی پیرسون</p>
+<p dir="rtl" align="right">پوشش سه محور کامل است. همه مدخل‌ها در خلاصه پشتوانه دارند. نام سنجه و روش جست‌وجو را دقیق می‌کند. تکرار نمانده و تعداد با ضابطه سازگار است.</p>
 <h3 dir="rtl" align="right">ارزیابی آزمون</h3>
-<p dir="rtl" align="right">قبول. هر هشت ورودی بررسی شد. دو ادغام، سه حذف و سه افزودن، فهرست را به شش مدخل رساند. ادغام دو اصطلاح تحصیلی فقط بر اساس تعریف همین چکیده انجام شد.</p>
+<p dir="rtl" align="right">قبول. دو هم‌معنی ادغام و اصطلاح نامرتبط با دلیل حذف شد.</p>
 <h2 dir="rtl" align="right">آزمون ۲</h2>
 <h3 dir="rtl" align="right">ورودی</h3>
-<p dir="rtl" align="right">برای بررسی ارتباط استفاده از هوش مصنوعی در آموزش برنامه‌نویسی با مهارت حل مسئله دانشجویان کلیدواژه پیشنهاد بده.</p>
+<p dir="rtl" align="right">برای بررسی کیفیت توضیح متنی هوش مصنوعی در ماموگرافی کلیدواژه بده. روش نامعلوم است.</p>
 <h3 dir="rtl" align="right">خروجی</h3>
-<p dir="rtl" align="right"><strong>وضعیت موقت</strong></p>
+<p dir="rtl" align="right"><strong>موقت</strong> — مسئله کیفیت توضیح متنی و حوزه ماموگرافی است. روش در ورودی نیست.</p>
 <table dir="rtl">
 <thead>
 <tr>
-<th dir="rtl" align="right">محور</th>
-<th dir="rtl" align="right">مفهوم</th>
-<th dir="rtl" align="right">شاهد</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td dir="rtl" align="right">مسئله</td>
-<td dir="rtl" align="right">ارتباط کاربرد ابزار با مهارت دانشجویان</td>
-<td dir="rtl" align="right">«استفاده از هوش مصنوعی» و «مهارت حل مسئله»</td>
-</tr>
-<tr>
-<td dir="rtl" align="right">حوزه</td>
-<td dir="rtl" align="right">آموزش برنامه‌نویسی</td>
-<td dir="rtl" align="right">«آموزش برنامه‌نویسی»</td>
-</tr>
-<tr>
-<td dir="rtl" align="right">روش</td>
-<td dir="rtl" align="right">نامشخص</td>
-<td dir="rtl" align="right">هدف بررسی ارتباط است و روش ذکر نشده است.</td>
-</tr>
-</tbody>
-</table>
-<table dir="rtl">
-<thead>
-<tr>
-<th dir="rtl" align="right">عبارت پیشنهادی</th>
+<th dir="rtl" align="right">پیشنهاد</th>
 <th dir="rtl" align="right">تصمیم</th>
-<th dir="rtl" align="right">صورت منتخب</th>
 <th dir="rtl" align="right">دلیل</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td dir="rtl" align="right">هوش مصنوعی</td>
+<td dir="rtl" align="right">ماموگرافی</td>
 <td dir="rtl" align="right">افزودن</td>
-<td dir="rtl" align="right">هوش مصنوعی</td>
-<td dir="rtl" align="right">نوع دقیق ابزار مشخص نیست.</td>
+<td dir="rtl" align="right">نوع تصویر</td>
 </tr>
 <tr>
-<td dir="rtl" align="right">آموزش برنامه‌نویسی</td>
+<td dir="rtl" align="right">توضیح متنی</td>
 <td dir="rtl" align="right">افزودن</td>
-<td dir="rtl" align="right">آموزش برنامه‌نویسی</td>
-<td dir="rtl" align="right">زمینه کاربرد است.</td>
+<td dir="rtl" align="right">نوع خروجی</td>
 </tr>
 <tr>
-<td dir="rtl" align="right">مهارت حل مسئله</td>
+<td dir="rtl" align="right">هوش مصنوعی توضیح‌پذیر</td>
 <td dir="rtl" align="right">افزودن</td>
-<td dir="rtl" align="right">مهارت حل مسئله</td>
-<td dir="rtl" align="right">مهارت مورد بررسی است.</td>
-</tr>
-<tr>
-<td dir="rtl" align="right">دانشجویان</td>
-<td dir="rtl" align="right">حذف از پیشنهادها</td>
-<td dir="rtl" align="right">—</td>
-<td dir="rtl" align="right">به تنهایی گروه مورد مطالعه را دقیق مشخص نمی‌کند.</td>
+<td dir="rtl" align="right">موضوع تفسیر تصمیم مدل</td>
 </tr>
 </tbody>
 </table>
-<p dir="rtl" align="right"><strong>۳ کلیدواژه موقت</strong> — متن برای انتخاب روش یا گروه تخصصی‌تر اطلاعات کافی ندارد.</p>
-<p dir="rtl" align="right">هوش مصنوعی، آموزش برنامه‌نویسی، مهارت حل مسئله</p>
-<ul dir="rtl" align="right">
-<li dir="rtl" align="right">پوشش نیازمند اصلاح است چون روش مشخص نیست.</li>
-<li dir="rtl" align="right">ارتباط قبول است چون هر سه عبارت در ورودی آمده‌اند.</li>
-<li dir="rtl" align="right">دقت و جست‌وجوپذیری نیازمند اصلاح است چون نوع ابزار مشخص نیست.</li>
-<li dir="rtl" align="right">نبود تکرار قبول است چون هر عبارت نقش جداگانه دارد.</li>
-<li dir="rtl" align="right">رعایت ضوابط قابل بررسی نیست چون محدودیتی اعلام نشده است.</li>
-</ul>
-<p dir="rtl" align="right">روش پژوهش چیست؟ کدام ابزار و کدام گروه دانشجویان را بررسی می‌کنید؟</p>
+<p dir="rtl" align="right"><strong>۳ مدخل</strong> — ماموگرافی، توضیح متنی، هوش مصنوعی توضیح‌پذیر</p>
+<p dir="rtl" align="right">پوشش روش ناقص است. سه عبارت مرتبط و متمایزند. دقت جست‌وجو با تعیین سنجه بیشتر می‌شود. ضوابط نامعلوم است. کیفیت را چه کسی و با چه سنجه‌ای ارزیابی می‌کند؟ نشریه چند مدخل می‌پذیرد؟</p>
 <h3 dir="rtl" align="right">ارزیابی آزمون</h3>
-<p dir="rtl" align="right">قبول. فهرست موقت ماند و از واژه «ارتباط» نوع مطالعه یا نام آزمون آماری استنباط نشد.</p>
+<p dir="rtl" align="right">قبول. روش آماری از نمونه دیگر وارد نشد.</p>
 </div>
