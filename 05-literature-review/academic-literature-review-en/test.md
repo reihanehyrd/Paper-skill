@@ -20,6 +20,8 @@ How does coding assistant use frequency relate to problem-solving scores? Two fi
 | A, Methods ¶2 and Table 1 | 80 first-year students, self-report | Assisted assignment, r = 0.38 |
 | B, Methods ¶3 and Table 2 | 60 third-year students, automatic logs | Unaided test, r = −0.12 |
 
+**Topic-oriented review** — The shared question concerns performance, and assessment conditions help interpret the contrast.
+
 **Synthesis** — Usage frequency correlated positively with assisted assignment scores (A, Table 1) and negatively with unaided test scores (B, Table 2). The scores capture performance under different conditions. Student year and recording method also varied (A, Methods ¶2 and B, Methods ¶3). Assessment conditions might contribute to the difference, but their contribution cannot be isolated from student experience or measurement differences.
 
 **Position** — The proposed paper compares both outcomes in one first-year group. A common logging method could also reduce measurement differences.
@@ -38,14 +40,14 @@ The question concerns assistant use and unaided test scores. Record C, Methods p
 
 ### Output
 
-**Incomplete review**
+**Incomplete review** — An author-oriented summary using the report identifier isolates the only documented contribution.
 
 | Record | Decision | Reason |
 |---|---|---|
 | C | Retain with limits | Methods ¶1 documents the sample and measures. Table 3 reports the estimate. |
 | Note | Hold | Study identity, design and results location are missing. |
 
-Among 40 first-year students assessed through automatic logs and an unaided test (C, Methods ¶1), the observed correlation was 0.20 (C, Table 3).
+Record C used automatic logs and an unaided test for 40 first-year students (Methods ¶1) and reported a correlation of 0.20 (Table 3).
 
 **Checks and requests** — Only this estimate is traceable. Neither disagreement nor its explanation can be evaluated. Please supply the second study’s identifier, methods passage, sample, assessment conditions and result row. Which population and measures will the current study use? Its position remains open.
 

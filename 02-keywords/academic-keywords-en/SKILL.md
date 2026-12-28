@@ -1,9 +1,9 @@
 ---
 name: academic-keywords-en
-description: Extract, select and audit English research paper keywords. Use for indexing terms, synonym resolution, duplicate detection and review of broad or unsupported keywords.
+description: Select and audit paper keywords for scope, specificity, searchability and redundancy. Respond in English.
 ---
 
-# Skill 2 of 9 | Select and evaluate paper keywords
+# Skill 2 of 9 | Paper keywords
 
 ## Goal and inputs
 
@@ -20,6 +20,10 @@ Respond in English. Choose search terms that help readers find the paper by its 
 4. Review every candidate separately. For exact repeats or contextual synonyms, keep one clear conventional form and map each merged entry to it. Related concepts and broader or narrower terms are not automatically synonyms. Ask if the distinction is unclear.
 5. Replace overly broad terms with specific phrases supported by the study or remove them. Explain why unrelated or unsupported terms were excluded. Add missing core concepts with textual evidence.
 6. Rank by relevance. Honor the venue's limits. If no count is prescribed, include only enough terms to cover distinct concepts. Never invent filler. Assess searchability through clarity and specificity. Do not claim verified indexing or search popularity without evidence.
+
+## Count and specificity
+
+Check the venue’s subject categories first. Replace labels unique to a local cohort or class with terms readers in the field would search for. Prefer more than five entries when venue rules and distinct concepts permit. Separate an analysis technique from the study design only when each serves a different search need. Explain a shorter list.
 
 ## Missing information
 

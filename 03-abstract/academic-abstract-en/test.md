@@ -12,7 +12,11 @@ A programming instructor asks whether generative AI tool use relates to GPA. Met
 
 **Final abstract**
 
-In programming education, instructors need to understand how students’ use of generative AI tools relates to academic performance. This study examined the association between the extent of tool use and grade point average among undergraduate computer engineering students at the University of Tehran. We used Pearson correlation to analyze complete usage questionnaires and official grade point averages for 200 students. The observed correlation was 0.42. Greater tool use was associated with higher grades in this sample. The study design cannot establish whether using these tools increased grades.
+In programming education, grade point average is one measure of academic performance. This study examined the association between generative AI tool use and grade point average among undergraduate computer engineering students at the University of Tehran. Of 220 students invited, 200 had complete usage questionnaires and official grade point averages. We analyzed these paired records using Pearson correlation.
+
+The correlation between reported tool use and grade point average was 0.42 among the 200 students with complete data. Greater reported use was associated with higher grades in this sample. The study design cannot establish whether using generative AI tools improves academic performance.
+
+**Format** — Two paragraphs, 101 words. Checks are outside the abstract.
 
 **Checks**
 

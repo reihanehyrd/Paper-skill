@@ -1,7 +1,7 @@
 <div dir="rtl" align="right">
-<h1 dir="rtl" align="right">گزارش آزمون کلیدواژه‌ها</h1>
-<p dir="rtl" align="right">در هر آزمون، <bdi dir="ltr">ChatGPT</bdi> دستورالعمل مهارت را روی داده‌های فرضی اجرا کرد.</p>
-<h2 dir="rtl" align="right">آزمون ۱ | پالایش فهرست اولیه</h2>
+<h1 dir="rtl" align="right">گزارش آزمون | کلیدواژه‌های مقاله</h1>
+<p dir="rtl" align="right">این دو آزمون با داده‌های فرضی و اجرای مستقیم دستورالعمل در چت جی‌پی‌تی انجام شدند.</p>
+<h2 dir="rtl" align="right">آزمون ۱</h2>
 <h3 dir="rtl" align="right">ورودی</h3>
 <p dir="rtl" align="right"><strong>عنوان</strong> — رابطه میزان استفاده از ابزارهای هوش مصنوعی با عملکرد تحصیلی دانشجویان کارشناسی مهندسی کامپیوتر دانشگاه تهران</p>
 <p dir="rtl" align="right"><strong>چکیده</strong> — این پژوهش رابطه میزان استفاده از ابزارهای هوش مصنوعی مولد و عملکرد تحصیلی دانشجویان مهندسی کامپیوتر را بررسی می‌کند. در مطالعه توصیفی همبستگی، داده‌های ۲۰۰ دانشجوی کارشناسی دانشگاه تهران با پرسش‌نامه گردآوری شد. عملکرد تحصیلی (پیشرفت تحصیلی) با میانگین نمرات سنجیده شد. ضریب همبستگی پیرسون ۰٫۴۲ بود.</p>
@@ -99,10 +99,22 @@
 <td dir="rtl" align="right">مطالعه همبستگی</td>
 <td dir="rtl" align="right">طرح پژوهش در چکیده آمده و در فهرست غایب است.</td>
 </tr>
+<tr>
+<td dir="rtl" align="right">میانگین نمرات</td>
+<td dir="rtl" align="right">افزودن</td>
+<td dir="rtl" align="right">میانگین نمرات</td>
+<td dir="rtl" align="right">شاخص عینی سنجش عملکرد را برای جست‌وجو مشخص می‌کند.</td>
+</tr>
+<tr>
+<td dir="rtl" align="right">ضریب همبستگی پیرسون</td>
+<td dir="rtl" align="right">افزودن</td>
+<td dir="rtl" align="right">ضریب همبستگی پیرسون</td>
+<td dir="rtl" align="right">روش تحلیل را در کنار نوع طرح نشان می‌دهد.</td>
+</tr>
 </tbody>
 </table>
-<p dir="rtl" align="right"><strong>۴ کلیدواژه</strong></p>
-<p dir="rtl" align="right">هوش مصنوعی مولد، عملکرد تحصیلی، دانشجویان مهندسی کامپیوتر، مطالعه همبستگی</p>
+<p dir="rtl" align="right"><strong>۶ کلیدواژه</strong></p>
+<p dir="rtl" align="right">هوش مصنوعی مولد، عملکرد تحصیلی، دانشجویان مهندسی کامپیوتر، مطالعه همبستگی، میانگین نمرات، ضریب همبستگی پیرسون</p>
 <table dir="rtl" align="right">
 <thead>
 <tr>
@@ -117,7 +129,7 @@
 </tr>
 <tr>
 <td dir="rtl" align="right">ارتباط</td>
-<td dir="rtl" align="right">قبول. هر چهار عبارت در متن پشتوانه دارند.</td>
+<td dir="rtl" align="right">قبول. هر شش عبارت در متن پشتوانه دارند.</td>
 </tr>
 <tr>
 <td dir="rtl" align="right">دقت و جست‌وجوپذیری</td>
@@ -129,13 +141,13 @@
 </tr>
 <tr>
 <td dir="rtl" align="right">ضوابط</td>
-<td dir="rtl" align="right">قبول. چهار مدخل در بازه مجاز است.</td>
+<td dir="rtl" align="right">قبول. شش مدخل در بازه مجاز است.</td>
 </tr>
 </tbody>
 </table>
 <h3 dir="rtl" align="right">ارزیابی آزمون</h3>
-<p dir="rtl" align="right">قبول. هر هشت ورودی بررسی شد. دو ادغام، سه حذف و یک افزودن، فهرست را به چهار مدخل رساند. ادغام دو اصطلاح تحصیلی فقط بر اساس تعریف همین چکیده انجام شد.</p>
-<h2 dir="rtl" align="right">آزمون ۲ | اطلاعات ناقص</h2>
+<p dir="rtl" align="right">قبول. هر هشت ورودی بررسی شد. دو ادغام، سه حذف و سه افزودن، فهرست را به شش مدخل رساند. ادغام دو اصطلاح تحصیلی فقط بر اساس تعریف همین چکیده انجام شد.</p>
+<h2 dir="rtl" align="right">آزمون ۲</h2>
 <h3 dir="rtl" align="right">ورودی</h3>
 <p dir="rtl" align="right">برای بررسی ارتباط استفاده از هوش مصنوعی در آموزش برنامه‌نویسی با مهارت حل مسئله دانشجویان کلیدواژه پیشنهاد بده.</p>
 <h3 dir="rtl" align="right">خروجی</h3>
@@ -202,7 +214,7 @@
 </tr>
 </tbody>
 </table>
-<p dir="rtl" align="right"><strong>۳ کلیدواژه موقت</strong></p>
+<p dir="rtl" align="right"><strong>۳ کلیدواژه موقت</strong> — متن برای انتخاب روش یا گروه تخصصی‌تر اطلاعات کافی ندارد.</p>
 <p dir="rtl" align="right">هوش مصنوعی، آموزش برنامه‌نویسی، مهارت حل مسئله</p>
 <ul dir="rtl" align="right">
 <li dir="rtl" align="right">پوشش نیازمند اصلاح است چون روش مشخص نیست.</li>
