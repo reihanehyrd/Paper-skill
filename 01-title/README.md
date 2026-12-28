@@ -1,24 +1,11 @@
-# مهارت ۱ از ۹ | عنوان مقاله
-## Academic article titles
+<div dir="rtl" align="right">
+<h1 dir="rtl" align="right">عنوان مقاله | مهارت ۱ از ۹</h1>
+<p dir="rtl" align="right"><a href="academic-title-fa/SKILL.md">راهنمای فارسی</a> · <a href="academic-title-fa/test.md">گزارش دو آزمون فارسی</a></p>
+<p dir="rtl" align="right">برای تکرار آزمون، دستورالعمل را همراه با ورودی هر مورد جداگانه اجرا کنید. داده‌ها فرضی هستند. خروجی‌ها با اجرای مستقیم دستورالعمل در چت جی‌پی‌تی تهیه شده‌اند.</p>
+</div>
 
-این مهارت با تکیه بر پرسش، دامنه و روش پژوهش، عنوان می‌سازد و ادعاهای عنوان اولیه را با شواهد می‌سنجد.
+## Article title
 
-The skill drafts research titles and checks whether the study design and evidence support the wording.
+[English skill](academic-title-en/SKILL.md) · [Two English tests](academic-title-en/test.md)
 
-| زبان / Language | دستورالعمل / Skill | ورودی، خروجی و ارزیابی / Test report |
-| --- | --- | --- |
-| فارسی | [academic-title-fa](academic-title-fa/SKILL.md) | [آزمون‌های ۱ و ۲](academic-title-fa/test.md) |
-| English | [academic-title-en](academic-title-en/SKILL.md) | [Tests 3 and 4](academic-title-en/test.md) |
-
-## اجرای دوباره
-
-نسخهٔ زبان مورد نظر را فعال کنید. برای هر آزمون، فقط بخش ورودی را در گفت‌وگویی تازه به مهارت بدهید. خروجی را با معیار انتهای همان آزمون بسنجید. داده‌ها فرضی‌اند.
-
-## Repeating the tests
-
-Enable the relevant language version. For each case, submit only its input in a fresh conversation and compare the response with the assessment criteria at the end of the case. The data are fictional.
-
-| معیار / Criterion | فارسی | English |
-| --- | --- | --- |
-| اصلاح ادعای علّی / Revise causal overclaims | ۱ — قبول | 3 — Pass |
-| تشخیص اطلاعات ناقص / Identify missing information | ۲ — قبول | 4 — Pass |
+Run each input separately with the skill instructions. The examples use fictional data. ChatGPT applied the instructions directly in conversation.
