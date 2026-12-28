@@ -1,4 +1,4 @@
-# Article keyword tests
+# Paper keyword tests
 
 ChatGPT applied the instructions directly to fictional study data.
 

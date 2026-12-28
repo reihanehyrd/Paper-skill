@@ -1,9 +1,9 @@
 ---
 name: academic-title-en
-description: Generate or review English research article titles from a question, scope, method and evidence. Use for title drafting, revision or checking unsupported claims. Ask for missing information before finalizing.
+description: Generate or review English research paper titles from a question, scope, method and evidence. Use for title drafting, revision or checking unsupported claims. Ask for missing information before finalizing.
 ---
 
-# Skill 1 of 9 | Draft and evaluate a research article title
+# Skill 1 of 9 | Draft and evaluate a research paper title
 
 ## Goal
 

@@ -1,6 +1,6 @@
 <div dir="rtl" align="right">
 <h1 dir="rtl" align="right">گزارش آزمون کلیدواژه‌ها</h1>
-<p dir="rtl" align="right">اجرای مستقیم دستورالعمل در چت جی‌پی‌تی با داده‌های فرضی</p>
+<p dir="rtl" align="right">در هر آزمون، <bdi dir="ltr">ChatGPT</bdi> دستورالعمل مهارت را روی داده‌های فرضی اجرا کرد.</p>
 <h2 dir="rtl" align="right">آزمون ۱ | پالایش فهرست اولیه</h2>
 <h3 dir="rtl" align="right">ورودی</h3>
 <p dir="rtl" align="right"><strong>عنوان</strong> — رابطه میزان استفاده از ابزارهای هوش مصنوعی با عملکرد تحصیلی دانشجویان کارشناسی مهندسی کامپیوتر دانشگاه تهران</p>

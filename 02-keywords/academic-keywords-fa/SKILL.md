@@ -1,6 +1,6 @@
 ---
 name: academic-keywords-fa
-description: Extract, select and audit Persian research article keywords. Use for indexing terms, synonym resolution, duplicate detection and review of broad or unsupported keywords.
+description: Extract, select and audit Persian research paper keywords. Use for indexing terms, synonym resolution, duplicate detection and review of broad or unsupported keywords.
 ---
 
 <div dir="rtl" align="right">

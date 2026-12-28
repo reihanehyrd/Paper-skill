@@ -1,4 +1,4 @@
-# Article title tests
+# Paper title tests
 
 ChatGPT applied the instructions directly to fictional study data.
 
