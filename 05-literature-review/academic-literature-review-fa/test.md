@@ -10,7 +10,7 @@
 </ul>
 <h3 dir="rtl" align="right">خروجی</h3>
 <p dir="rtl" align="right"><strong>مقایسه نهایی در محدوده دو کارت تمرینی</strong></p>
-<table dir="rtl" align="right">
+<table dir="rtl">
 <thead>
 <tr>
 <th dir="rtl" align="right">شاهد</th>
@@ -42,7 +42,7 @@
 <p dir="rtl" align="right">پرسش درباره رابطه استفاده از دستیار و نمره آزمون مستقل است. کارت ج، روش بند ۱ و جدول ۳، در ۴۰ دانشجوی سال اول با ثبت خودکار و آزمون بدون ابزار ضریب پیرسون مثبت ۰٫۲۰ گزارش کرده است. یک یادداشت بدون شناسه می‌گوید «مطالعه دیگری خلاف این را ثابت کرد». طرح حاضر مشخص نیست.</p>
 <h3 dir="rtl" align="right">خروجی</h3>
 <p dir="rtl" align="right"><strong>مرور ناقص</strong> — برای بیان سهم تنها مطالعه قابل ردیابی، از الگوی نویسنده‌محور با شناسه گزارش استفاده می‌کنم.</p>
-<table dir="rtl" align="right">
+<table dir="rtl">
 <thead>
 <tr>
 <th dir="rtl" align="right">مدرک</th>

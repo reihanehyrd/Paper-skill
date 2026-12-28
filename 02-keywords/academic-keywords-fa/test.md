@@ -9,7 +9,7 @@
 <p dir="rtl" align="right">فهرست را بازبینی کن. نشریه ۴ تا ۶ کلیدواژه می‌پذیرد.</p>
 <h3 dir="rtl" align="right">خروجی</h3>
 <p dir="rtl" align="right"><strong>وضعیت نهایی</strong></p>
-<table dir="rtl" align="right">
+<table dir="rtl">
 <thead>
 <tr>
 <th dir="rtl" align="right">محور</th>
@@ -35,7 +35,7 @@
 </tr>
 </tbody>
 </table>
-<table dir="rtl" align="right">
+<table dir="rtl">
 <thead>
 <tr>
 <th dir="rtl" align="right">عبارت</th>
@@ -115,7 +115,7 @@
 </table>
 <p dir="rtl" align="right"><strong>۶ کلیدواژه</strong></p>
 <p dir="rtl" align="right">هوش مصنوعی مولد، عملکرد تحصیلی، دانشجویان مهندسی کامپیوتر، مطالعه همبستگی، میانگین نمرات، ضریب همبستگی پیرسون</p>
-<table dir="rtl" align="right">
+<table dir="rtl">
 <thead>
 <tr>
 <th dir="rtl" align="right">معیار</th>
@@ -152,7 +152,7 @@
 <p dir="rtl" align="right">برای بررسی ارتباط استفاده از هوش مصنوعی در آموزش برنامه‌نویسی با مهارت حل مسئله دانشجویان کلیدواژه پیشنهاد بده.</p>
 <h3 dir="rtl" align="right">خروجی</h3>
 <p dir="rtl" align="right"><strong>وضعیت موقت</strong></p>
-<table dir="rtl" align="right">
+<table dir="rtl">
 <thead>
 <tr>
 <th dir="rtl" align="right">محور</th>
@@ -178,7 +178,7 @@
 </tr>
 </tbody>
 </table>
-<table dir="rtl" align="right">
+<table dir="rtl">
 <thead>
 <tr>
 <th dir="rtl" align="right">عبارت پیشنهادی</th>

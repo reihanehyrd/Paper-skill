@@ -18,7 +18,7 @@ description: Generate or review Persian research paper titles from a question, s
 <p dir="rtl" align="right">ابتدا کامل بودن ورودی را بسنج. در صورت ابهام در پرسش، روش یا دامنه، بخش توقف را اجرا کن.</p>
 <p dir="rtl" align="right">۱. چکیده را بخوان. اگر پژوهش در مرحله طرح است، پرسش، روش و خروجی مورد انتظار را در دو جمله خلاصه کن. هدف‌ها را از یافته‌های به‌دست‌آمده جدا کن.</p>
 <p dir="rtl" align="right">۲. سه تا هفت واژه یا عبارت کلیدی انتخاب کن. با آن‌ها به چهار پرسش زیر پاسخ بده.</p>
-<table dir="rtl" align="right">
+<table dir="rtl">
 <thead>
 <tr>
 <th dir="rtl" align="right">مؤلفه</th>
