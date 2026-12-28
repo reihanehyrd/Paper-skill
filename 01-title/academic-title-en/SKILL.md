@@ -18,6 +18,8 @@ Respond in English. Use the research question, scope and method to write a title
 
 ## Procedure
 
+Check the question, method and scope first. If any is unclear, apply the stopping rules.
+
 1. Read the abstract. For a proposal, summarize the question, method and intended contribution in two sentences. Distinguish objectives from findings.
 2. Select three to seven key terms or phrases. Use them to answer the following questions.
 
@@ -29,7 +31,7 @@ Respond in English. Use the research question, scope and method to write a title
 | D | Which data, population or setting define its scope? |
 
 3. Draft two titles. Lead with the contribution in one and the objective or method in the other. Try “[contribution] for [objective] using [method] in [setting].” For an observational study of an association, use the relationship under study as the contribution.
-4. Match each claim to evidence in the input. If the only evidence is a correlation, replace causal wording such as “causes,” “effect” or “reduces” with “association” or “correlation.” If results are absent, do not claim a direction, superiority or success.
+4. Match each claim to evidence in the input. If the only evidence is a correlation, replace causal wording such as “causes,” “effect” or “reduces” with “association” or “correlation.” Distinguish the sign of a sample correlation from statistical significance. If results are absent, do not claim a direction, superiority or success.
 5. Preserve the main contribution. Remove vague adjectives such as “novel” and redundant phrases first. If the title is still long, try omitting the setting. If that would broaden the scope, retain it and move secondary methodological details to the abstract.
 6. Review both drafts against the criteria below. Prefer the shortest version that preserves essential information. Correct unsupported claims in both drafts before selecting one.
 
