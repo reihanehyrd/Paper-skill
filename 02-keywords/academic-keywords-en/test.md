@@ -1,8 +1,8 @@
-# Paper keyword tests
+# Paper keywords tests
 
-ChatGPT applied the instructions directly to fictional study data.
+ChatGPT applied the instructions directly to two fictional cases.
 
-## Test 1 | Candidate review
+## Test 1
 
 ### Input
 
@@ -35,24 +35,26 @@ Review the list. The journal requires four to six keywords.
 | Education | Remove | — | The student group conveys a more specific context. |
 | Generative Artificial Intelligence (second) | Merge | Generative artificial intelligence | Exact repeat of the first entry. |
 | Correlational study | Add | Correlational study | The abstract names this design and the candidates omit it. |
+| Grade point average | Add | Grade point average | Identifies the operational measure of performance. |
+| Pearson correlation | Add | Pearson correlation | Identifies the analysis technique within the broader study design. |
 
-**Selected keywords (4)**
+**Selected keywords (6)**
 
-Generative artificial intelligence, Academic performance, Computer engineering students, Correlational study
+Generative artificial intelligence, Academic performance, Computer engineering students, Correlational study, Grade point average, Pearson correlation
 
 | Criterion | Assessment |
 |---|---|
 | Coverage | Pass. The variables, population and design are represented. |
-| Relevance | Pass. All four terms have textual support. |
+| Relevance | Pass. All six terms have textual support. |
 | Precision and searchability | Pass. The technology and discipline narrow the search. |
 | Redundancy | Pass. Each concept appears once. |
-| Venue compliance | Pass. Four entries meet the stated range. |
+| Venue compliance | Pass. Six entries meet the stated range. |
 
 ### Test assessment
 
-Pass. All eight occurrences received decisions. Two merges, three removals and one addition leave four terms. The synonym decision relies on the shared definition in this abstract.
+Pass. All eight occurrences received decisions. Two merges, three removals and three additions leave six terms. The synonym decision relies on the shared definition in this abstract.
 
-## Test 2 | Incomplete input
+## Test 2
 
 ### Input
 
@@ -75,7 +77,7 @@ Suggest keywords for research on the relationship between artificial intelligenc
 | Problem-solving skills | Add | Problem-solving skills | Names the skill of interest. |
 | Students | Exclude | — | The population label alone lacks specificity. |
 
-**Provisional keywords (3)**
+**Provisional keywords (3)** — The text does not support a specific method or narrower population.
 
 Artificial intelligence, Programming education, Problem-solving skills
 

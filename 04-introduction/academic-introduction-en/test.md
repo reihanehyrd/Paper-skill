@@ -16,6 +16,8 @@ When designing programming exercises, instructors decide when students may use a
 
 **Review** — The decision establishes the stakes. The first transition stops because there is no evidence for the claimed gap. The objective suits a correlational design, but its link to earlier limitations remains unverified.
 
+**Moves** — M1 is clear. Missing evidence in M2 blocks M3 and M4c. The objective and design support M4a and M4b. No outline was supplied for M5.
+
 **Evidence needed** — Please provide the methods passage and results row from the closest study. Did it sample first-year students, measure frequency or only access, and test students without tools? Where is the limitation documented? To retain the field-wide claim, provide databases, search strings, dates and screening results.
 
 ### Test assessment
@@ -36,7 +38,9 @@ When planning programming exercises, instructors need to distinguish performance
 
 Among 80 first-year students, more frequent use was associated with higher assignment grades (Report A, Table 1). The assignment allowed assistance (Report A, Methods). Those grades therefore leave open how students perform unaided.
 
-To address this measurement gap, the present study examines independent test performance. Among first-year programming students, how is weekly coding assistant use associated with scores on an unaided problem-solving test?
+The present study aims to examine independent performance. Its correlational design pairs weekly use frequency with unaided test scores for first-year students. This distinction may help instructors interpret assisted assignment grades alongside independent performance. Among first-year programming students, how is weekly coding assistant use associated with scores on an unaided problem-solving test?
+
+**Moves** — Paragraph 1 establishes the stakes (M1). Paragraph 2 connects Report A to its limitation (M2 and M3). Paragraph 3 gives the aim, design and potential value (M4a–M4c). M5 is omitted because no unusual structure was reported.
 
 **Review** — The practical decision motivates the distinction in assessment conditions. That distinction links the opening to Report A. Its documented limitation leads directly to the unaided outcome. The question matches the correlational objective. No open issues within the stated scope.
 
