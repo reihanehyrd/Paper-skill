@@ -3,24 +3,33 @@ name: academic-paper-en
 description: Draft or review a research paper in English using nine bundled skills. Trace claims to evidence and revise dependent sections when findings change.
 ---
 
-# Paper drafting and review
+# Master skill for paper drafting and review
 
-Use all nine bundled skills from one request. In **draft mode**, produce a coherent paper. In **review mode**, audit an existing paper and revise only affected passages. For a **test report**, return the execution trace and selected outputs.
+Accept one request. For drafting, apply all nine skills and return a coherent paper. For review, check the supplied text against its evidence and preserve supported passages.
 
-## 1. Gather the inputs
+## 1. Shared inputs
 
-| Input | Required details | If incomplete, ask |
-|---|---|---|
-| Question | Objective, population, unit and outcome | What relationship or difference is being studied, and in whom? |
-| Sources | Text or excerpt, ID and locator | Which passage supports the claim about previous work? |
-| Methods | Design, selection, instruments and analysis | How were cases selected and variables computed? |
-| Data | Counts, units, original output and finding locations | Which original row gives the estimate and sample size? |
+Accept the following fields in one message or extract them from supplied files. Do not ask again for information already available.
 
-Request available drafts, tables, figures, appendix inventory and venue rules. Omit identifiers. Group essential questions and continue independent work.
+> **Request** — Draft or review, language and output format  
+> **Question** — Population, variables and relationship or contrast  
+> **Sources** — Document details, relevant passages and evidence locations for each study  
+> **Methods** — Design, selection, tools, collection, exclusions and analysis  
+> **Data** — Initial and final counts, measures, units and permitted raw data or actual analysis values for each question  
+> **Attachments** — Draft for review, tables, figures, appendices and venue rules as available
 
-## 2. Run the skills in order
+### Missing information
 
-Read the linked instructions at each step. If a file is missing, request it and mark that step unavailable.
+- Question unclear? Ask which outcome matters and whether the unit is an image or a person.
+- Only a source name supplied? Request the passage or finding that supports the claim.
+- Method incomplete? Ask how the sample was selected and the measure derived.
+- Only a table number supplied? Request the table or the row with both variables, count, statistic and value.
+
+Group the questions. Continue supported work and never substitute a prior study’s results for current findings.
+
+## 2. Run the nine skills and pass outputs forward
+
+Read the instructions linked in each row. Use the request or an earlier step’s output. Flag any unavailable skill.
 
 | Step | Input | Output | Used in |
 |---|---|---|---|
@@ -34,13 +43,24 @@ Read the linked instructions at each step. If a file is missing, request it and 
 | 8. [Keywords](references/academic-keywords-en/SKILL.md) | Title, abstract and method | Distinct search terms | Below abstract |
 | 9. [Appendices](references/academic-appendices-en/SKILL.md) | Text, mentions and files | Inventory or reason to omit | End matter |
 
-## 3. Transfer evidence
+### How one finding reaches the abstract
 
-For each question record the locator, group, count, measure, value and units. Mark the row verified within the input, incomplete or conflicting. Only verified rows feed the conclusion and abstract.
+In the exercise in section 4, the analysis input gives 200 images, model confidence, Dice score and Pearson r = 0.42.
 
-For example, if a table reports a correlation, keep the variables, sample count and coefficient in the abstract. Never convert the coefficient into a percentage improvement. Keep the table locator in the audit.
+1. **Methods** — Subtracting 20 missing masks from 220 images gives 200.
+2. **Results** — Count, variables and statistic match the design. Accept the estimate as reported. Without raw data, do not claim independent recalculation.
+3. **Conclusion** — Greater confidence accompanied higher overlap in this sample.
+4. **Abstract** — “Across 200 mammograms, the Pearson correlation between model confidence and Dice score was 0.42.”
 
-## 4. Review an existing paper
+These values illustrate the workflow. Never use them to complete a missing input.
+
+### Assemble the paper
+
+Present title, abstract, keywords, introduction, literature review, methods, results, conclusion and applicable appendices. Link the gap to the question, each question to its analysis and each result to a bounded conclusion. Use consistent terms and remove repetition. Separate audit notes from the paper.
+
+## 3. Review and rerun
+
+Check each claim in an existing or generated paper against its question, method and evidence.
 
 - **Question and methods** — Match units, population and variables. Can the design answer the question?
 - **Introduction and literature review** — Locate evidence for the gap. Missing input cannot establish a field-wide absence.
@@ -49,16 +69,20 @@ For example, if a table reports a correlation, keep the variables, sample count 
 - **Abstract and keywords** — Trace numbers to original rows and terms to distinct concepts. Remove duplicates.
 - **Appendices** — Match numbers, titles and files in both directions. Never invent a missing supplement.
 
-## 5. Rerun affected steps
+### Repair procedure
 
-Repair the earliest error first. After a finding is withdrawn, rerun results, conclusion and abstract. Change title, keywords and appendices only if dependent. For changes in question or method, restart at the first affected step and check all dependents.
+1. Record location, original wording, evidence and proposed edit. If primary records conflict, request clarification.
+2. Start at the earliest affected step. For an abstract-only error, revise the abstract and check the title. For a changed estimate, rerun results, conclusion and abstract. For a changed analysis unit, start with methods.
+3. Recheck numbers, scope and meaning throughout. Log resolved edits. Hold unsupported claims and ask for specific evidence.
 
-Never recover withdrawn values from old prose. Missing data imply neither zero nor no association. Pause only the blocked path and request the specific missing evidence.
+## 4. Worked example and withdrawal
 
-## 6. Return the requested output
+[Full input](input.md) · [GPT response and nine-step trace](report.md)
 
-- **Draft** — Assemble title, abstract, keywords, introduction, literature review, methods, results, conclusion and necessary appendices in reading order. Unify terminology. Separate open issues from the paper.
-- **Review** — Record the location, original wording, evidence, replacement and recheck.
-- **Test report** — Give one row per skill with input and output. Show one evidence transfer and the effect of withdrawal.
+The sample asks about heatmap overlap with lesions. Removing the correlation leaves the count recoverable from methods but removes support for the sign and magnitude. Never recover evidence from earlier output.
 
-Keep the draft provisional while a central claim lacks support.
+- **Rewrite** results without the estimate or direction. Withhold the conclusion. Retain only abstract background, purpose and methods.
+- **Check** the title and keywords for result claims and review references to withdrawn material.
+- **Preserve** the question, methods, prior work and independent supported findings.
+
+For a trial report, give one row per skill with input and actual output. Identify unresolved work and the evidence required.

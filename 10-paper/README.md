@@ -1,36 +1,29 @@
 <div dir="rtl">
 
-# مهارت اصلی نگارش و بازبینی مقاله
+# راهنمای نگارش و بازبینی مقاله
 
-برای دیدن نتیجه اجرای مهارت، اول [آزمون‌ها و پاسخ‌های فارسی](academic-paper-fa/test.md) را باز کنید. برای خواندن دستورالعمل، [مهارت اصلی فارسی](academic-paper-fa/SKILL.md) را ببینید.
+[مهارت اصلی](academic-paper-fa/SKILL.md) · [متن آماده ارسال](academic-paper-fa/input.md) · [گزارش اجرای آزمایشی](academic-paper-fa/report.md)
 
-## چطور اجرا کنم؟
+## چطور آزمون را اجرا کنم؟
 
-۱. پوشه `academic-paper-fa` را با زیرپوشه `references` در اختیار عامل قرار دهید. اگر فقط متن می‌پذیرد، دستورالعمل اصلی و متن ۹ مهارت پیوندشده را با نام هر مهارت در همان گفتگو قرار دهید.
+۱. فایل فشرده را باز کنید. از پوشه فارسی، فایل مهارت اصلی و ۹ فایل داخل پوشه زیرمجموعه آن را با حفظ مسیرها در اختیار مدل بگذارید. اگر امکان بارگذاری پوشه ندارید، متن دستورها را در یک سند با نام هر مهارت جدا کنید.
 
-۲. برای آزمون، از یکی از سه مثال فقط بخش «درخواست و ورودی ارسالی به GPT» را کپی کنید. پاسخ و ارزیابی را همراه ورودی نفرستید.
+۲. در یک گفتگوی تازه، متن «ورودی نمونه» را کامل کپی کنید و یک بار بفرستید. گزارش را برای مدل نفرستید. نمونه از مدل می‌خواهد هر ۹ مرحله را اجرا کند و پاسخ را کوتاه بنویسد.
 
-۳. برای مقاله خودتان، پرسش، منابع، روش، داده و پیوست‌های مجاز را همراه یکی از این دو درخواست بفرستید.
+۳. پاسخ را با «گزارش اجرای آزمایشی» مقایسه کنید. ببینید آیا مدل تعداد تصاویر را درست حساب کرده و تفاوت همبستگی و درصد بهبود را تشخیص داده است.
 
-> با اجرای هر ۹ مهارت، پیش‌نویس مقاله را بنویس. برای هر ادعای بدون شاهد سوال تکمیلی بپرس و گزارش کنترل را جدا بده.
+۴. در یک گفتگوی تازه با همان دستورها، فقط ردیف «ی۱» را از ورودی حذف کنید. مدل باید ضریب را درخواست کند. عددهای مثال آموزشی داخل دستورها شاهد این اجرا نیستند.
 
-> متن پیوست را با هر ۹ مهارت بازبینی کن. خطاها را با شاهد توضیح بده و بخش‌های اصلاح‌شده را دوباره بررسی کن.
+## برای پژوهش خودم چه بفرستم؟
 
-پوشه مهارت‌های مستقل برای اجرای خودکار است. لازم نیست آن‌ها را به ترتیب باز کنید.
+در ابتدای پیام یکی از دو درخواست زیر را بگذارید. سپس پرسش، منابع، روش و داده‌های خود را طبق بخش اول مهارت اصلی در همان پیام وارد کنید. اطلاعات هویتی و محرمانه را حذف کنید.
 
-</div>
+- **نگارش** — «با هر ۹ مهارت، پیش‌نویس کامل مقاله را به فارسی بنویس. مواردی را که به اطلاعات بیشتری نیاز دارند در پایان جدا کن.»
+- **بازبینی** — «متن پیوست را با هر ۹ مهارت بررسی کن. برای هر ایراد، محل، شاهد و بازنویسی را بنویس و بخش‌های وابسته را دوباره بررسی کن.» متن مورد بررسی را هم ضمیمه کنید.
 
-## English
+## ۹ مهارت مستقل به ترتیب تکلیف
 
-Start with [test inputs and GPT responses](academic-paper-en/test.md) or read the [master instructions](academic-paper-en/SKILL.md).
-
-Load the entire `academic-paper-en` folder including `references`. In a text-only environment, supply the master and nine named instructions together. To reproduce a test, send only its request and input. For your own work, attach the question, sources, methods, data and permitted supplements with one request.
-
-> Draft a paper using all nine skills. Request missing evidence and return a separate audit.
-
-> Review the attached paper with all nine skills. Explain each error with evidence and recheck affected sections.
-
-## Independent skills
+ترتیب اجرای مهارت‌ها در بخش دوم دستور اصلی آمده است.
 
 | شماره | فارسی | English |
 |---|---|---|
@@ -43,3 +36,13 @@ Load the entire `academic-paper-en` folder including `references`. In a text-onl
 | 7 | [نتایج](academic-paper-fa/references/academic-results-fa/SKILL.md) | [Results](academic-paper-en/references/academic-results-en/SKILL.md) |
 | 8 | [جمع‌بندی](academic-paper-fa/references/academic-conclusion-fa/SKILL.md) | [Conclusion](academic-paper-en/references/academic-conclusion-en/SKILL.md) |
 | 9 | [ضمائم](academic-paper-fa/references/academic-appendices-fa/SKILL.md) | [Appendices](academic-paper-en/references/academic-appendices-en/SKILL.md) |
+
+</div>
+
+## English guide
+
+[Master instructions](academic-paper-en/SKILL.md) · [Sample request](academic-paper-en/input.md) · [Trial report](academic-paper-en/report.md)
+
+Load the English master instructions with all nine files under references. Send the entire sample request in one message. Keep the report for comparison. Repeat in a fresh conversation without row F1. The model should request the missing coefficient. Instruction examples are never evidence.
+
+For a full paper, request a complete draft and supply your question, sources, methods and data. For review, include the existing paper and request evidence, edits and a recheck of affected sections.
