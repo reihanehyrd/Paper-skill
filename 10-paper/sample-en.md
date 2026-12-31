@@ -11,7 +11,3 @@ Fictional input reused from abstract test 1 and introduction test 2. These exerc
 - F1 — Exercise Table 2, confidence and Dice row, 200 images, Pearson r = 0.42.
 - Supplements and format — No inventory or venue rules supplied.
 
-## Separate runs
-
-1. In review mode supply the complete input and check this deliberately flawed abstract sentence. “Diagnostic accuracy increased by 42%.”
-2. For deletion, send only the input above without the F1 line, review sentence or previous output.

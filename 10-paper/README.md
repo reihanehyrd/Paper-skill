@@ -7,12 +7,17 @@
 <blockquote>
 <p dir="rtl" align="right">مهارت اصلی فارسی را در حالت نگارش روی ورودی پیوست اجرا کن. هر ۹ مرحله را دنبال کن. برای این آزمون فقط مسیر اجرا، وضعیت بخش‌ها و پرسش‌های باز را برگردان.</p>
 </blockquote>
-<p dir="rtl" align="right">۳. برای بازبینی، متن موجود را همراه همان ورودی بفرستید.</p>
+<p dir="rtl" align="right">۳. برای بازبینی، از <a href="review-fa.md">متن آزمایشی بازبینی</a> همراه ورودی نمونه استفاده کنید.</p>
 <blockquote>
 <p dir="rtl" align="right">مقاله پیوست را با هر ۹ مهارت بازبینی کن. محل خطا، شاهد، اصلاح پیشنهادی و نتیجه کنترل دوباره را گزارش کن. متن تاییدشده را حفظ کن.</p>
 </blockquote>
-<p dir="rtl" align="right">۴. برای تکرار آزمون حذف، در گفتگوی تازه خط یافته را از ورودی حذف کنید. گزارش قبلی را به مدل ندهید. خروجی را با <a href="report-fa.md">گزارش اجرا</a> مقایسه کنید.</p>
-<p dir="rtl" align="right">این تحویل شامل گزارش آزمایشی است. متن کامل مقاله در کارگاه سوم ارائه می‌شود. نمونه از تمرین‌های پیشین ماموگرافی است و داده بالینی واقعی یا منبع منتشرشده محسوب نمی‌شود.</p>
+<p dir="rtl" align="right">۴. برای تکرار آزمون حذف، در گفتگوی تازه فقط <a href="withdrawn-fa.md">ورودی بدون یافته</a> را بفرستید. گزارش قبلی را به مدل ندهید. خروجی را با <a href="report-fa.md">گزارش اجرا</a> مقایسه کنید.</p>
+<h2 dir="rtl" align="right">اجرای پژوهش خودتان</h2>
+<p dir="rtl" align="right">برای تولید پیش‌نویس کامل، متن نمونه را با پرسش، مدارک، بخش روش و خروجی تحلیل خود جایگزین کنید. این بار درخواست را به گزارش مسیر محدود نکنید.</p>
+<blockquote>
+<p dir="rtl" align="right">با اجرای هر نه مهارت، یک پیش‌نویس یکپارچه فارسی بنویس. مدرک هر ادعا را کنترل کن. هرجا داده کافی نیست، جای خالی و پرسش تکمیلی را در یادداشت جدا ثبت کن. در پایان، متن مقاله و گزارش کنترل را جدا تحویل بده.</p>
+</blockquote>
+<p dir="rtl" align="right">فایل‌های زیر به ترتیب اجرای مهارت‌ها مرتب شده‌اند. برای اجرای تک‌مهارت، راهنمای همان ردیف را با ورودی مشخص‌شده در جدول مهارت اصلی به مدل بدهید. برای اجرای یکپارچه، انتخاب و اتصال گام‌ها بر عهده مهارت اصلی است.</p>
 </div>
 
 ## Paper workflow
@@ -21,11 +26,17 @@ Keep the [English master](academic-paper-en/SKILL.md) and its references togethe
 
 > Run academic-paper-en in draft mode on the attached input. For this test return the nine-step trace, section status and open questions only.
 
-For review, attach an existing paper and the same evidence.
+For review, attach the [review fixture](review-en.md) and the sample evidence.
 
 > Review the attached paper with all nine skills. Locate errors, show evidence, propose corrections and recheck dependencies. Preserve supported text.
 
-For the deletion test, remove the finding line and repeat in a fresh conversation without the previous output. Compare with the [run report](report-en.md). The sample is fictional. The full paper is reserved for workshop three.
+For the deletion test, send only the [input without the finding](withdrawn-en.md) in a new conversation. Compare the response with the [run report](report-en.md).
+
+For your own research, replace the sample with your question, evidence, methods and analysis output. Use the following request.
+
+> Apply all nine skills to draft one coherent English paper. Verify each claim against the supplied evidence. Put unresolved items and focused questions in a separate note. Return the paper and the audit separately.
+
+The links below follow execution order. To run one skill independently, supply its instructions and the inputs named in its row of the master workflow.
 
 
 | Step | فارسی | English |

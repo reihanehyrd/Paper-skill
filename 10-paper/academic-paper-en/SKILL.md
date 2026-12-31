@@ -43,3 +43,32 @@ Map existing passages and locations to all nine steps. Apply the same criteria t
 ## Output
 
 In draft mode assemble title, abstract, keywords, introduction, literature review, methods, results, conclusion and necessary appendices. Unify terminology and numbering. Cite only supplied verifiable records. In review mode deliver the issue log and revised passages. For a trace-only request return the execution record, evidence transfer and open items. Label the paper provisional until critical gaps are resolved.
+
+## One-request execution
+
+1. Use review mode for criticism of an existing text and draft mode for writing. If both are requested, retain the original and explain revisions. Clarify only ambiguous intent.
+2. Fix variable names, units and group labels before writing. Treat an initial title as provisional. If the abstract or title is absent, start from the question and methods summary. Finalize both only after findings are checked. This breaks circular dependencies.
+3. Give each question, dataset and finding a distinct ID. Match samples and methods before transferring a finding. Do not conceal differences in definitions or analysis units by renaming them. Store each checked value once with its exact locator and reuse that entry throughout.
+4. Assemble in reading order. Keep the introduction focused on the gap and reserve detailed study comparisons for the literature review. Align methods and findings with question order. Keep causal explanations out of descriptive results. Return to those questions in the conclusion. Keep audit notes outside the paper.
+
+## Review rules for an existing paper
+
+| Section | Decision check | Repair |
+|---|---|---|
+| Title | Do population and outcome match Methods? | Use association language unless the design supports causality. |
+| Keywords | Does each term add a distinct search concept? | Merge synonyms and explain exclusions. |
+| Abstract | Does each number retain its meaning from the body? | Rewrite from verified rows or hold the finding and conclusion. |
+| Introduction | Does evidence motivate the gap and objective? | Request search evidence for claims of absence. |
+| Literature review | Are methods and samples comparable? | Locate the evidence and qualify differences. |
+| Methods | Can a reader reconstruct selection and measurement? | Request the missing rule, instrument or transformation. |
+| Results | Do text, tables and figures agree with primary output? | Log competing values and locations, then consult the original. |
+| Conclusion | Does the answer exceed the finding or sample? | Narrow the answer and separate implications. |
+| Appendices | Do labels, files and mentions match both ways? | Flag missing items without inventing replacements. |
+
+## Delivery and stopping rules
+
+- Log each skill, input, output, status and dependent section. Use Verified within the available evidence, Incomplete for missing details and Conflicting for unresolved contradictions.
+- Mark absent passages Not supplied. Absence alone does not establish a defect in the original paper.
+- Record before and after wording with reasons. Prioritize numerical errors, attribution and scope over style.
+- When a repair needs new evidence, stop that path after one pass. Resume from the earliest affected step upon receiving it. Preserve independent findings.
+- Trace each abstract claim back through the results and methods to the question. Remove or hold claims that fail this check.

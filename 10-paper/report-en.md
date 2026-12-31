@@ -1,6 +1,6 @@
 # Trial run | Draft and review
 
-The nine instructions were applied directly in this conversation to fictional inputs. This is the trace for the exercise. The complete paper is reserved for workshop three.
+The nine instructions were applied directly in this conversation to fictional inputs. This is the trace for the exercise.
 
 | Step and skill | Input | Output and status |
 |---|---|---|
@@ -30,3 +30,23 @@ The title and conclusion now agree with the reported relationship. No causal or 
 - The neutral title and method keywords stand. Prior work, methods, introductory question and appendix status are unaffected.
 
 **Request** — Supply the original correlation row from Table 2 with count and analysis version. Completing the paper also requires publication details, image selection rules, heatmap threshold and appendix inventory. Status remains provisional.
+
+## Review of an existing text
+
+Numbers identify the [review excerpts](review-en.md). This run used the [sample with F1](sample-en.md).
+
+| Location and original claim | Evidence and decision | Replacement or action |
+|---|---|---|
+| 1. Improvement across centers | Q1 concerns overlap at one center. | Use the neutral title in step 7. |
+| 2. Repetition, Technology, Blockchain | Duplicate, broad and unsupported terms | Use the six terms in step 8. |
+| 3. Accuracy up 42% | Table 2 gives a coefficient. | Use the corrected abstract sentence above. |
+| 4. No study | One record cannot establish absence. | Record A leaves the confidence relationship unresolved. |
+| 5. Correlation in A | A omitted confidence. | Record A summarized mean Dice for 80 images. |
+| 6. Random patient sample | The unit is an image. Selection is unknown. | Of 220 images, 20 lacked masks and were excluded. Request the selection rule. |
+| 7. 0.48 in 220 images | Both values conflict with Table 2. | Pearson r was 0.42 across 200 images. |
+| 8. Guaranteed diagnosis | Both scope and outcome changed. | Higher confidence accompanied higher Dice in this sample. |
+| 9. Appendix 1 | Inventory unavailable. | Request the file, title and version before confirming the reference. |
+
+**Recheck** — Correcting the unit and counts in Methods preceded checking Table 2 against Results. The revised conclusion, abstract and title no longer claim improved accuracy. Selection evidence and the appendix file remain open.
+
+**Deletion test criterion** — With the [independent input](withdrawn-en.md), the sample count remains recoverable. “The association was examined” is supported. Neither a positive association nor no association is established.
